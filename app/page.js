@@ -67,11 +67,11 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",mainEntity:faqs.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}) }} />
-      <header className="hero">
+      <header className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="大衆酒場ひのでの店舗写真" width="1280" height="1280" fetchPriority="high" />
         <nav><a className="brand" href="#">{store.name}</a><div><a href="#features">特徴</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#faq">FAQ</a><a href="#english">English</a></div></nav>
         <div className="heroInner">
           <p className="eyebrow">三軒茶屋・太子堂の大衆居酒屋</p>
-          <h1>{store.name}</h1>
+          <h1><small>大衆酒場</small>ひので<small>三軒茶屋 · HINODE</small></h1>
           <p className="roman">{store.romanized}</p>
           <p className="lead">1時間980円の飲み放題と、壱岐牛ハンバーグをはじめとする肉料理。金・土・日・祝日は、日の出に近い翌朝5時まで営業しています。</p>
           <div className="actions"><a className="primary" href={store.reserve}>席を予約する</a><a className="secondary" href="tel:0364509394">電話する</a></div>
@@ -87,7 +87,7 @@ export default function Home() {
             <article><b>02</b><h3>肉料理と大衆メニュー</h3><p>壱岐牛100%のハンバーグやコロッケ、鶏料理をはじめ、酒場で楽しむ創作料理を用意しています。</p></article>
             <article><b>03</b><h3>週末は朝5時まで</h3><p>金・土・日・祝日・祝前日は翌朝5時まで。1階カウンター、2階テーブル、3階座敷の三階建てです。</p></article>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="大衆酒場ひのでの提供写真" width="1567" height="1045" loading="lazy" /><figcaption>大衆酒場ひので</figcaption></figure>
 
         <section className="dark" id="menu">
           <p className="sectionNo">02 — MENU</p><h2>メニュー・プラン</h2>
@@ -115,14 +115,14 @@ export default function Home() {
           <div className="mapCard"><span>東京都世田谷区</span><strong>太子堂<br />2—29—5</strong><small>HEIWA BUILDING<br />SANGENJAYA, TOKYO</small></div>
         </section>
 
-        <section id="faq"><p className="sectionNo">05 — FAQ</p><h2>よくある質問</h2><div className="faq">{faqs.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
-
         <section className="english" id="english">
           <p className="sectionNo">06 — ENGLISH GUIDE</p><h2>Taishu Sakaba Hinode</h2>
           <p className="lead">A casual Japanese izakaya in Taishido, Sangenjaya. Hinode serves meat dishes, creative izakaya food and a ¥980 one-hour all-you-can-drink plan. On Fridays, Saturdays, Sundays and public holidays, it stays open until 5:00 a.m.</p>
           <dl className="englishInfo"><div><dt>Type</dt><dd>Japanese izakaya / meat dishes / creative cuisine</dd></div><div><dt>Address</dt><dd>Heiwa Building, 2-29-5 Taishido, Setagaya-ku, Tokyo</dd></div><div><dt>Hours</dt><dd>Mon, Wed, Thu 5:00 p.m.–1:00 a.m.<br />Fri–Sun, holidays and days before holidays 5:00 p.m.–5:00 a.m.</dd></div><div><dt>Closed</dt><dd>Tuesdays</dd></div><div><dt>Reservation</dt><dd><a href={store.reserve}>Book online</a> or call <a href="tel:0364509394">{store.phone}</a></dd></div></dl>
           <p className="notice">Guests must be aged 20 or over. The drink plan requires a minimum of two hours; please confirm food-order and extension conditions when booking.</p>
         </section>
+
+        <section id="faq"><p className="sectionNo">05 — FAQ</p><h2>よくある質問</h2><div className="faq">{faqs.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
 
         <section className="links"><p className="sectionNo">07 — LINKS</p><h2>公式・予約リンク</h2><div className="linkGrid"><a href={store.website}>公式サイト <span>↗</span></a><a href={store.reserve}>ホットペッパー予約 <span>↗</span></a><a href="https://tabelog.com/tokyo/A1317/A131706/13298503/">食べログ予約 <span>↗</span></a><a href={store.instagram}>Instagram <span>↗</span></a><a href={store.maps}>Googleマップ <span>↗</span></a></div></section>
 
