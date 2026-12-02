@@ -1,8 +1,9 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://hinode-sangenjaya.vercel.app";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: "大衆酒場ひので 【980円飲み放題×深夜営業】三軒茶屋 居酒屋",
   description:
@@ -21,3 +22,5 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) { return <html lang="ja"><body>{children}</body></html>; }
+
+export const metadata = {...originalMetadata, title:"大衆酒場ひので", openGraph:{...originalMetadata.openGraph,title:"大衆酒場ひので"},twitter:{...originalMetadata.twitter,title:"大衆酒場ひので"}};

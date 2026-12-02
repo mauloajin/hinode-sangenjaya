@@ -1,5 +1,5 @@
 const store = {
-  name: "大衆酒場ひので 【980円飲み放題×深夜営業】三軒茶屋 居酒屋",
+  name: "大衆酒場ひので",
   romanized: "Taishu Sakaba Hinode",
   address: "東京都世田谷区太子堂２丁目29-5 平和ビル",
   phone: "03-6450-9394",
@@ -47,7 +47,7 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Restaurant",
-    name: store.name,
+    name: "大衆酒場ひので",
     alternateName: store.romanized,
     url: "https://hinode-sangenjaya.vercel.app/",
     telephone: store.phone,
@@ -71,7 +71,7 @@ export default function Home() {
         <nav><a className="brand" href="#">{store.name}</a><div><a href="#features">特徴</a><a href="#info">店舗情報</a><a href="#access">アクセス</a><a href="#faq">FAQ</a><a href="#english">English</a></div></nav>
         <div className="heroInner">
           <p className="eyebrow">三軒茶屋・太子堂の大衆居酒屋</p>
-          <h1><small>大衆酒場</small>ひので<small>三軒茶屋 · HINODE</small></h1>
+          <h1 className="google-store-title">{"大衆酒場ひので"}</h1>
           <p className="roman">{store.romanized}</p>
           <p className="lead">1時間980円の飲み放題と、壱岐牛ハンバーグをはじめとする肉料理。金・土・日・祝日は、日の出に近い翌朝5時まで営業しています。</p>
           <div className="actions"><a className="primary" href={store.reserve}>席を予約する</a><a className="secondary" href="tel:0364509394">電話する</a></div>
@@ -99,7 +99,7 @@ export default function Home() {
         <section id="info">
           <p className="sectionNo">03 — INFORMATION</p><h2>店舗基本情報</h2>
           <dl className="info">
-            <div><dt>店舗名</dt><dd>{store.name}<small>{store.romanized}</small></dd></div>
+            <div><dt>店舗名</dt><dd>{"大衆酒場ひので"}</dd></div>
             <div><dt>業態</dt><dd>居酒屋・創作料理・肉料理</dd></div>
             <div><dt>住所</dt><dd>{store.address}</dd></div>
             <div><dt>電話番号</dt><dd><a href="tel:0364509394">{store.phone}</a></dd></div>
